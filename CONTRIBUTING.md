@@ -1,4 +1,4 @@
-## Contributing to VWO OpenFeature Provider PHP
+## Contributing to Wingify OpenFeature Provider PHP
 
 We love your input! We want to make contributing to this project as easy and transparent as possible, whether it's:
 
@@ -23,7 +23,7 @@ When you submit code changes, your submissions are understood to be under the sa
 
 ### Report bugs using GitHub issues
 
-We use GitHub issues to track public bugs. Report a bug by [opening a new issue](https://github.com/wingify/vwo-openfeature-provider-php/issues); it's that easy!
+We use GitHub issues to track public bugs. Report a bug by [opening a new issue](https://github.com/wingify/wingify-openfeature-provider-php/issues); it's that easy!
 
 **Note**: Write bug reports with detail, background, and sample code
 
